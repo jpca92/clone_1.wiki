@@ -12,19 +12,19 @@ Las entregas están distribuidas de la siguiente manera:
 
 Durante las primeras semanas del curso, el equipo construirá una versión de la plataforma haciendo uso de herramientas de contenerización, la cual debe cumplir con algunos requerimientos de negocio y de arquitectura definidos. Esta entrega solo tendrá en cuenta los temas vistos durante las semanas 1 y 2.
 
-La fecha límite de envío para esta entrega será el sábado 24 de agosto del 2024 11:59 pm GMT - 5.
+La fecha límite de envío para esta entrega será el sábado 8 de febrero del 2025 11:59 pm GMT - 5.
 
 ## Entrega 2: semana 6
 
 Para esta entrega el equipo aplicará patrones de diseño y nuevas tecnologías para agregar nuevas características a la aplicación implementando microservicios. Esta entrega solo tendrá en cuenta los temas vistos durante las semanas 3 y 4.
 
-La fecha límite de envío para esta entrega será el sábado 14 de septiembre del 2024 11:59 PM GMT - 5.
+La fecha límite de envío para esta entrega será el sábado 1 de marzo del 2025 11:59 PM GMT - 5.
 
 ## Entrega 3: semana 8
 
 Para esta entrega el equipo se concentrará en agregar nuevos componentes a la aplicación haciendo uso de tecnologías sin servidor y patrones de arquitectura orientada a eventos. Para esta entrega se tendrá en cuenta los temas vistos hasta la semana 7.
 
-La fecha límite de envío para esta entrega será el sábado 28 de septiembre del 2024 11:59 PM GMT - 5.
+La fecha límite de envío para esta entrega será el sábado 15 de marzo del 2025 11:59 PM GMT - 5.
 
 > Nota: Los criterios de calificación, así como las reglas para la presentación y posterior calificación, se encuentran en la sección de reglas del curso.
 
