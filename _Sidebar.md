@@ -3,7 +3,6 @@
 1. [Introducción](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/proyecto-202511/wiki)
 2. [Descripción general](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/proyecto-202511/wiki/Descripci%C3%B3n-del-proyecto)
 3. [Metodología](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/proyecto-202511/wiki/Metodolog%C3%ADa)
-4. [Requerimientos](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/proyecto-202511/wiki/Requerimientos)
 4. Decisiones de Arquitectura
     * [Vista de información](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/proyecto-202511/wiki/Vista-de-información)
     * [Vista funcional](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/proyecto-202511/wiki/Vista-Funcional)
