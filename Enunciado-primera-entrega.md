@@ -119,7 +119,7 @@ La calificación se realizará tomando como base esta [rúbrica](https://github.
 
 # Prerrequisitos y restricciones
 
-La entrega debe cumplir con las restricciones indicadas en el [documento de restricciones](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/proyecto-202414/wiki/Restricciones) y se debe hacer uso de las tecnologías definidas en el [documento de tecnologías](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/proyecto-202511/wiki/Tecnolog%C3%ADas).
+La entrega debe cumplir con las restricciones indicadas en el [documento de restricciones](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/proyecto-202511/wiki/Restricciones) y se debe hacer uso de las tecnologías definidas en el [documento de tecnologías](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/proyecto-202511/wiki/Tecnolog%C3%ADas).
 
 # Estrategia recomendada
 
