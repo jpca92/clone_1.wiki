@@ -17,5 +17,5 @@
 ---
 #### Entregables
 
-1. [Enunciado primera entrega](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/proyecto-202414/wiki/Enunciado-primera-entrega)
-    * [Rúbrica de calificación](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/proyecto-202414/wiki/R%C3%BAbrica-de-calificaci%C3%B3n-primera-entrega)
+1. [Enunciado primera entrega](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/proyecto-202511/wiki/Enunciado-primera-entrega)
+    * [Rúbrica de calificación](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/proyecto-202511/wiki/R%C3%BAbrica-de-calificaci%C3%B3n-primera-entrega)
