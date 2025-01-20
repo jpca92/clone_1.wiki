@@ -175,5 +175,16 @@
       <td>No se encuentra configurada una red o no se puede verificar por medio del pipeline.</td>
       <td>0</td>
     </tr>
+    <tr>
+      <td rowspan=2>Red</td>
+      <td rowspan=2>Red entre TODOS los servicios que permite la comunicación entre ellas.</td>
+      <td rowspan=2>3</td>
+      <td>Se encuentra configurada una red entre los servicios que les permite comunicar entre ellas. Esta red está correctamente nombrada y se valida satisfactoriamente por medio del pipeline.</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>No se encuentra configurada una red o no se puede verificar por medio del pipeline.</td>
+      <td>0</td>
+    </tr>
   </tbody>
 </table>
