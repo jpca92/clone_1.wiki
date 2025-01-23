@@ -137,7 +137,7 @@ La aplicación de usuarios es el componente más crítico por ser una dependenci
 - Formar el equipo
 - Planear de las actividades y división de responsabilidades. Haga uso del tablero Kanban de su repositorio para planear y gestionar su trabajo.
 - Definir las tecnologías y la estructura de los microservicios.
-- Iniciar la construcción de las aplicaciones, incluyendo las pruebas. Le recomendamos seguir la misma estrategia de la entrega 1 para esta semana, y pasar a K8s en la segunda.
+- Iniciar la construcción de las aplicaciones, incluyendo las pruebas.
 
 ## ¿Qué debería hacer la semana 2?
 
